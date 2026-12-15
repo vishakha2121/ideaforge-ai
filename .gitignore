@@ -48466,30 +48466,3 @@ Thumbs.db
 desktop.ini
 
 # ===== Secrets (VERY IMPORTANT) =====
-.env
-.env.local
-*.pem
-*.key
-# ===== Python / Backend =====
-__pycache__/
-*.py[cod]
-*$py.class
-venv/
-env/
-.venv/
-*.db
-*.sqlite3
-*.sqlite
-backend/.env
-backend/db/creative_engine.db
-*.log
-
-# ===== Node / Frontend =====
-node_modules/
-frontend/dist/
-frontend/build/
-frontend/.env
-.vite/
-npm-debug.log*
-
-.venv/
