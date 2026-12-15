@@ -48285,23 +48285,3 @@ env/
 *.db
 *.sqlite3
 *.sqlite
-backend/.env
-backend/db/creative_engine.db
-*.log
-
-# ===== Node / Frontend =====
-node_modules/
-frontend/dist/
-frontend/build/
-frontend/.env
-.vite/
-npm-debug.log*
-yarn-error.log*
-
-# ===== IDE / Editors =====
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# ===== OS =====
